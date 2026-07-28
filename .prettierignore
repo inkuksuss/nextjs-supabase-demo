@@ -1,0 +1,16 @@
+.next/
+node_modules/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+supabase/migrations/
+package-lock.json
+.vercel/
+
+# Claude Code 설정 및 문서 - 도구 검증 범위 밖 (기존 형식 유지)
+.claude/
+.mcp.json
+docs/
+*.md
+shrimp_data/
